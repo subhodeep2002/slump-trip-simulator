@@ -13,11 +13,12 @@ Replays real concrete truck trips reading by reading and shows how three slump f
 
 ## Trips
 
-68 trips, oldest first, one reading per minute. Truck 1033 unless noted.
+91 trips, oldest first, one reading per minute.
 
-- Trips 1 to 20: June and July 2026.
-- Trips 21 to 58: August and early September 2026, with the site cone test time.
-- Trips 59 to 68: October 2026. Trips 62 and 63 are trucks 1037 and 1038 (24 October). Where the slump sheet has no site test time, the prediction is compared at the first discharge.
+- Trips 1 to 20: truck 1033, June and July 2026.
+- Trips 21 to 58: truck 1033, August and early September 2026, with the site cone test time.
+- Trips 59 to 80: October and November 2026, trucks 1033, 1037 and 1038.
+- Trips 81 to 91: 1 to 5 December 2026, trucks 1033, 1037 and 1038.
 
 ## Use
 
